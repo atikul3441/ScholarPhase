@@ -1,0 +1,12 @@
+{% extends "core/base.html" %}
+{% block content %}
+<section class="sp-security-page" aria-labelledby="sp-reset-done-heading">
+  <div class="sp-security-panel">
+    <div class="sp-security-icon" aria-hidden="true">✉</div>
+    <h1 id="sp-reset-done-heading">Check your email</h1>
+    <p class="sp-security-intro">If an active ScholarPhase account is linked to that email address, a reset link has been generated.</p>
+    <div class="sp-security-note">On your local Mac development server, find the link in the <strong>Terminal running Django</strong> if the console email backend is active. For a deployed site, SMTP must be configured to deliver real email.</div>
+    <a class="sp-security-primary sp-security-link" href="/login/">Back to log in <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+{% endblock %}

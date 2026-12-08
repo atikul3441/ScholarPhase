@@ -1,0 +1,69 @@
+{
+  "project": "/Users/apple/ScholarPhase/ScholarPhase_Project",
+  "files": [
+    {
+      "path": "templates/registration/login.html",
+      "existed": true
+    },
+    {
+      "path": "templates/core/dashboard.html",
+      "existed": true
+    },
+    {
+      "path": "templates/core/base.html",
+      "existed": true
+    },
+    {
+      "path": "scholarphase/urls.py",
+      "existed": true
+    },
+    {
+      "path": "scholarphase/settings.py",
+      "existed": true
+    },
+    {
+      "path": "core/password_urls.py",
+      "existed": false
+    },
+    {
+      "path": "core/tests_password_recovery.py",
+      "existed": false
+    },
+    {
+      "path": "static/css/scholarphase-password.css",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/change_done.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/change_form.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_complete.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_confirm.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_done.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_email.txt",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_form.html",
+      "existed": false
+    },
+    {
+      "path": "templates/core/password_recovery/reset_subject.txt",
+      "existed": false
+    }
+  ]
+}

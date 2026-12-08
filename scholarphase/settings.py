@@ -221,3 +221,14 @@ if not DEBUG:
     SECURE_SSL_REDIRECT = True
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
+
+# ScholarPhase password recovery email configuration v1
+# Local development: print reset links in the Django runserver Terminal.
+# Never use the console backend to deliver real reset emails in production.
+# An already configured EMAIL_BACKEND (e.g., SMTP) is not overridden.
+if DEBUG and 'EMAIL_BACKEND' not in globals():
+    EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+if 'PASSWORD_RESET_TIMEOUT' not in globals():
+    PASSWORD_RESET_TIMEOUT = 3600  # One hour; Django's token checks this.
+if 'LOGIN_URL' not in globals():
+    LOGIN_URL = '/login/'  # ScholarPhase public student login page.

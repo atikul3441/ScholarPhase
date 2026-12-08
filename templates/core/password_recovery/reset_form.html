@@ -1,0 +1,21 @@
+{% extends "core/base.html" %}
+{% block content %}
+<section class="sp-security-page" aria-labelledby="sp-reset-heading">
+  <div class="sp-security-panel">
+    <a class="sp-security-back" href="/login/">← Back to log in</a>
+    <div class="sp-security-icon" aria-hidden="true">✉</div>
+    <h1 id="sp-reset-heading">Forgot your password?</h1>
+    <p class="sp-security-intro">Enter the email linked to your ScholarPhase account. We'll send a secure, one-time password reset link.</p>
+    <form method="post" class="sp-security-form" novalidate>
+      {% csrf_token %}
+      {{ form.non_field_errors }}
+      <label for="id_email">Account email</label>
+      <input type="email" name="email" id="id_email" value="{{ form.email.value|default_if_none:'' }}" autocomplete="email" required placeholder="you@example.com" aria-describedby="sp-email-help" />
+      {% if form.email.errors %}<div class="sp-security-error" role="alert">{{ form.email.errors }}</div>{% endif %}
+      <p id="sp-email-help" class="sp-security-hint">For privacy, we'll show the same confirmation even if this email isn't linked to an account.</p>
+      <button class="sp-security-primary" type="submit">Send reset link <span aria-hidden="true">→</span></button>
+    </form>
+    <p class="sp-security-foot">Remembered your password? <a href="/login/">Log in</a></p>
+  </div>
+</section>
+{% endblock %}
