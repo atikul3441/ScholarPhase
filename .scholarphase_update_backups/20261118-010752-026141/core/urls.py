@@ -1,0 +1,31 @@
+from django.urls import path
+from django.contrib.auth import views as auth_views
+from . import views
+urlpatterns=[
+ path('',views.home,name='home'),
+ path('scholarships/',views.scholarship_list,name='scholarship_list'),
+ path('scholarships/<slug:slug>/',views.scholarship_detail,name='scholarship_detail'),
+ path('scholarships/<slug:slug>/eligibility/',views.eligibility,name='eligibility'),
+ path('scholarships/<slug:slug>/save/',views.toggle_save,name='toggle_save'),
+ path('countries/',views.countries,name='countries'),
+ path('countries/<slug:slug>/',views.country_detail,name='country_detail'),
+ path('universities/<int:pk>/',views.university_detail,name='university_detail'),
+ path('compare/',views.compare,name='compare'),
+ path('upcoming/',views.upcoming,name='upcoming'),
+ path('calendar/',views.calendar,name='calendar'),
+ path('signup/',views.signup,name='signup'),
+ path('login/',auth_views.LoginView.as_view(template_name='registration/login.html'),name='login'),
+ path('logout/',auth_views.LogoutView.as_view(),name='logout'),
+ path('dashboard/',views.dashboard,name='dashboard'),
+ path('dashboard/profile/',views.profile,name='profile'),
+ path('dashboard/profile/education/add/',views.add_education,name='add_education'),
+ path('dashboard/profile/education/<int:pk>/delete/',views.delete_education,name='delete_education'),
+ path('dashboard/profile/language/add/',views.add_language,name='add_language'),
+ path('dashboard/profile/language/<int:pk>/delete/',views.delete_language,name='delete_language'),
+ path('dashboard/saved/',views.saved,name='saved'),
+ path('dashboard/documents/',views.documents,name='documents'),
+ path('dashboard/notifications/',views.notifications,name='notifications'),
+ path('dashboard/recommendations/',views.recommendations,name='recommendations'),
+ path('staff/',views.admin_portal,name='admin_portal'),
+ path('staff/verify/<int:pk>/',views.verify_scholarship,name='verify_scholarship'),
+]

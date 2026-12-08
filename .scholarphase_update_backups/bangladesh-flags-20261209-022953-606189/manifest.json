@@ -1,0 +1,25 @@
+{
+  "project": "/Users/apple/ScholarPhase/ScholarPhase_Project",
+  "files": [
+    {
+      "path": "templates/core/base.html",
+      "existed": true
+    },
+    {
+      "path": "static/js/scholarphase-globe.js",
+      "existed": true
+    },
+    {
+      "path": "static/css/scholarphase-globe.css",
+      "existed": true
+    },
+    {
+      "path": "core/management/commands/seed_bangladesh_scholarships.py",
+      "existed": false
+    },
+    {
+      "path": "core/management/commands/bangladesh_scholarships.json",
+      "existed": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project": "/Users/apple/ScholarPhase/ScholarPhase_Project",
+  "files": [
+    {
+      "path": "templates/core/base.html",
+      "existed": true
+    },
+    {
+      "path": "scholarphase/urls.py",
+      "existed": true
+    },
+    {
+      "path": "static/css/scholarphase-globe.css",
+      "existed": true
+    },
+    {
+      "path": "static/js/scholarphase-globe.js",
+      "existed": true
+    },
+    {
+      "path": "static/js/scholarphase-languages.js",
+      "existed": true
+    },
+    {
+      "path": "core/scholarphase_i18n.py",
+      "existed": false
+    }
+  ]
+}

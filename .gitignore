@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Database
+db.sqlite3
+*.sqlite3
+
+# macOS Files
+.DS_Store
+
+# Media Files
+media/
+
+# Collected Static Files
+staticfiles/
+
+# Logs
+*.log

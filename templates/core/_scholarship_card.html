@@ -1,0 +1,8 @@
+<article class="scholarship-card h-100">
+<div class="d-flex align-items-start justify-content-between gap-2"><span class="country-label">{{ scholarship.country.flag }} {{ scholarship.country.name }}</span><span class="status-tag status-{{ scholarship.application_status|slugify }}">{{ scholarship.application_status }}</span></div>
+<h3><a href="{% url 'scholarship_detail' scholarship.slug %}">{{ scholarship.title }}</a></h3>
+<div class="card-provider"><i class="bi bi-buildings"></i> {{ scholarship.provider.name }}</div>
+<p class="card-summary">{{ scholarship.summary|truncatechars:140 }}</p>
+<div class="card-tags"><span>{% if scholarship.verification_status == 'verified' %}<i class="bi bi-patch-check-fill"></i> Source reviewed{% else %}<i class="bi bi-shield-exclamation"></i> Verification pending{% endif %}</span><span>{{ scholarship.level }}</span><span>{{ scholarship.funding }}</span></div>
+<div class="card-foot"><span><i class="bi bi-calendar-event"></i> {% if scholarship.latest_deadline %}{{ scholarship.latest_deadline|date:'d M Y' }}{% else %}Check official dates{% endif %}</span><a href="{% url 'scholarship_detail' scholarship.slug %}" aria-label="View {{ scholarship.title }}">Details <i class="bi bi-arrow-up-right"></i></a></div>
+</article>

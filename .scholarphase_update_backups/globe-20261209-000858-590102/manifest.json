@@ -1,0 +1,27 @@
+{
+  "project": "/Users/apple/ScholarPhase/ScholarPhase_Project",
+  "files": [
+    {
+      "path": "templates/core/base.html",
+      "existed": true
+    },
+    {
+      "path": "static/css/scholarphase-globe.css",
+      "existed": false
+    },
+    {
+      "path": "static/js/scholarphase-globe.js",
+      "existed": false
+    },
+    {
+      "path": "static/js/scholarphase-languages.js",
+      "existed": false
+    },
+    {
+      "path": "static/js/world-land.json",
+      "existed": false
+    }
+  ],
+  "homepage": "templates/core/home.html",
+  "base": "templates/core/base.html"
+}
